@@ -1,0 +1,40 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Titillium Web;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #352f44;
+    
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ffff;
+    padding-top: 90px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button{
+    font-size: 1.2em;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+button:hover{
+    background-color: #00204a;
+    color: #eaf6f6;
+    border: none;
+}
+
